@@ -1,6 +1,2 @@
-.dev.vars
-.env
 node_modules
-.wrangler
 site/dist
-site/workbook
