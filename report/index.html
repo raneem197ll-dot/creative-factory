@@ -37,14 +37,17 @@ a{color:inherit;text-decoration:none}
 @keyframes fade{0%{opacity:0}6%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
 @keyframes kb{0%{transform:scale(1.02)}33%{transform:scale(1.12)}100%{transform:scale(1.12)}}
 .hero .slides{background:radial-gradient(520px 420px at 80% 18%,rgba(142,39,72,.5),transparent 65%),radial-gradient(520px 420px at 0% 60%,rgba(46,107,80,.35),transparent 65%),#0D0B0F}
-.hero .film{position:absolute;left:-10%;right:-10%;top:118px;height:230px;transform:rotate(-4deg);background:#050405;direction:ltr;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.6)}
-.hero .film::before,.hero .film::after{content:"";position:absolute;left:0;right:0;height:16px;z-index:2;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(244,233,220,.85) 10px 22px,transparent 22px 36px);-webkit-mask:linear-gradient(#000,#000);border-radius:2px}
-.hero .film::before{top:8px}.hero .film::after{bottom:8px}
-.hero .reel{position:absolute;top:30px;bottom:30px;left:0;display:flex;gap:12px;width:max-content;animation:reel 70s linear infinite}
-.hero .reel i{display:block;width:150px;height:100%;background:#000;overflow:hidden;border-radius:3px;flex:none}
-.hero .reel img{position:static;width:100%;height:100%;object-fit:cover;opacity:1;animation:none;filter:saturate(.9)}
+.hero .film{position:absolute;left:-12%;right:-12%;top:110px;height:250px;transform:rotate(-4deg);direction:ltr;overflow:hidden;filter:drop-shadow(0 26px 30px rgba(0,0,0,.65))}
+.hero .reel{position:absolute;top:0;bottom:0;left:0;display:flex;gap:12px;width:max-content;padding:0 6px;background:linear-gradient(180deg,#1a130d,#0a0806 18%,#0a0806 82%,#1a130d);animation:reel 70s linear infinite}
+.hero .reel::before,.hero .reel::after{content:"";position:absolute;left:0;right:0;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='27' height='14'%3E%3Crect x='6' y='2' width='15' height='10' rx='3' fill='%23F4E9DC' fill-opacity='.92'/%3E%3C/svg%3E") repeat-x;background-size:27px 14px}
+.hero .reel::before{top:9px}.hero .reel::after{bottom:9px}
+.hero .reel i{position:relative;display:block;width:150px;margin:36px 0 42px;background:#000;border-radius:2px;flex:none;box-shadow:0 0 0 1px rgba(255,170,90,.25),inset 0 0 0 1px rgba(0,0,0,.6);counter-increment:fr}
+.hero .reel i img{position:static;display:block;width:100%;height:100%;object-fit:cover;opacity:1;animation:none;filter:saturate(.92) contrast(1.04)}
+.hero .reel i::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(115deg,rgba(255,255,255,.16),rgba(255,255,255,0) 34%,rgba(255,170,90,.06));pointer-events:none}
+.hero .reel i::after{content:counter(fr) "A  ▸";position:absolute;left:2px;bottom:-24px;font:400 10px/1 'Mono',monospace;color:#F3A24B;letter-spacing:.08em}
+.hero .reel{counter-reset:fr}
 @keyframes reel{to{transform:translateX(-33.333%)}}
-@media(min-width:720px){.hero .film{height:300px;top:130px}.hero .reel i{width:200px}}
+@media(min-width:720px){.hero .film{height:330px;top:120px}.hero .reel i{width:210px}}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,11,15,.55) 0%,rgba(13,11,15,0) 16%,rgba(13,11,15,0) 44%,rgba(13,11,15,.9) 70%,var(--ink) 100%)}
 .hero .grid i{position:absolute;background:rgba(244,233,220,.1);animation:draw 2.4s ease-out both}
 .hero .grid .v{top:0;bottom:0;width:1px;transform-origin:top}.hero .grid .h{left:0;right:0;height:1px;transform-origin:right}
