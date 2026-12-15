@@ -30,7 +30,7 @@ a{color:inherit;text-decoration:none}
 
 <!-- ======= HERO ======= -->
 <style>
-.hero{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#000}
+.hero{position:relative;min-height:max(100svh,780px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#000}
 .hero .slides{position:absolute;inset:0}
 .hero .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade 21s infinite,kb 21s infinite}
 .hero .slides img:nth-child(1){animation-delay:-2s}.hero .slides img:nth-child(2){animation-delay:5s}.hero .slides img:nth-child(3){animation-delay:12s}
@@ -40,10 +40,10 @@ a{color:inherit;text-decoration:none}
 .hero .film{position:absolute;left:-10%;right:-10%;top:118px;height:230px;transform:rotate(-4deg);background:#050405;direction:ltr;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.6)}
 .hero .film::before,.hero .film::after{content:"";position:absolute;left:0;right:0;height:16px;z-index:2;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(244,233,220,.85) 10px 22px,transparent 22px 36px);-webkit-mask:linear-gradient(#000,#000);border-radius:2px}
 .hero .film::before{top:8px}.hero .film::after{bottom:8px}
-.hero .reel{position:absolute;top:30px;bottom:30px;left:0;display:flex;gap:12px;width:max-content;animation:reel 60s linear infinite}
+.hero .reel{position:absolute;top:30px;bottom:30px;left:0;display:flex;gap:12px;width:max-content;animation:reel 70s linear infinite}
 .hero .reel i{display:block;width:150px;height:100%;background:#000;overflow:hidden;border-radius:3px;flex:none}
 .hero .reel img{position:static;width:100%;height:100%;object-fit:cover;opacity:1;animation:none;filter:saturate(.9)}
-@keyframes reel{to{transform:translateX(-50%)}}
+@keyframes reel{to{transform:translateX(-33.333%)}}
 @media(min-width:720px){.hero .film{height:300px;top:130px}.hero .reel i{width:200px}}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,11,15,.55) 0%,rgba(13,11,15,0) 16%,rgba(13,11,15,0) 44%,rgba(13,11,15,.9) 70%,var(--ink) 100%)}
 .hero .grid i{position:absolute;background:rgba(244,233,220,.1);animation:draw 2.4s ease-out both}
@@ -78,7 +78,7 @@ a{color:inherit;text-decoration:none}
 @keyframes wheel{to{transform:translate(-50%,14px);opacity:0}}
 </style>
 <header class="hero" id="top">
-  <div class="slides"><div class="film"><div class="reel"><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i></div></div></div>
+  <div class="slides"><div class="film"><div class="reel"><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h4.jpg" alt=""></i><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h4.jpg" alt=""></i><i><img src="img/h1.jpg" alt=""></i><i><img src="img/h2.jpg" alt=""></i><i><img src="img/h3.jpg" alt=""></i><i><img src="img/h4.jpg" alt=""></i></div></div></div>
   <div class="shade"></div>
   <div class="grid"><i class="v" style="left:33.333%"></i><i class="v" style="left:66.666%;animation-delay:.3s"></i><i class="h" style="top:33.333%;animation-delay:.6s"></i><i class="h" style="top:66.666%;animation-delay:.9s"></i></div>
   <div class="cn c1"></div><div class="cn c2"></div><div class="cn c3"></div><div class="cn c4"></div>
